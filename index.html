@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>NCash Support System</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-950 text-white">
+
+<!-- HEADER -->
+<header class="p-4 bg-slate-900 text-center text-green-400 font-bold text-xl">
+💬 NCash 24/7 Support System
+</header>
+
+<!-- SUPPORT BOX -->
+<div class="max-w-md mx-auto mt-10 bg-slate-900 p-4 rounded">
+
+  <h2 class="text-lg font-bold mb-3">Live Support Chat</h2>
+
+  <div id="chat" class="h-64 overflow-auto bg-slate-800 p-2 rounded"></div>
+
+  <input id="msg" class="w-full p-2 mt-3 text-black" placeholder="Type message...">
+
+  <button onclick="send()" class="w-full bg-green-500 p-2 mt-2">
+    Send Message
+  </button>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/966548653816?text=Hello%20NCash%20Support%20Team"
+     class="block text-center mt-4 bg-green-600 p-3 rounded">
+     📲 Open WhatsApp Support
+  </a>
+
+</div>
+
+<!-- ADMIN PANEL PREVIEW -->
+<div class="max-w-md mx-auto mt-10 bg-slate-900 p-4 rounded">
+
+  <h2 class="text-lg font-bold mb-3">Admin Panel (Preview)</h2>
+
+  <div class="bg-slate-800 p-2 rounded mb-2">
+    User: Rahim → “Need help with transfer”
+  </div>
+
+  <div class="bg-slate-800 p-2 rounded mb-2">
+    User: Karim → “KYC pending issue”
+  </div>
+
+  <div class="bg-slate-800 p-2 rounded">
+    User: Salma → “Exchange rate question”
+  </div>
+
+</div>
+
+<script>
+function send(){
+  let msg = document.getElementById("msg").value;
+
+  let chat = document.getElementById("chat");
+
+  chat.innerHTML += "<div>🧑 You: " + msg + "</div>";
+  chat.innerHTML += "<div class='text-green-400'>Support: We will reply soon</div>";
+
+  document.getElementById("msg").value = "";
+}
+</script>
+
+</body>
+</html>
